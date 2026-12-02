@@ -1,6 +1,8 @@
-# rea-video-skill
+# 视频拆解技能（rea-video-skill）
 
-视频制作方式逆向拆解 Agent Skill（`SKILL.md` 与完整 `references/` 参考文档），适用于 Antigravity、Claude Code、Codex、Cursor 等支持 Agent Skills 规范的工具。
+**中文名称：视频拆解技能**（底层技能 ID：`rea-video`）
+
+视频制作方式逆向拆解 Agent Skill（`SKILL.md` 与完整 `references/` 参考文档），适用于 Antigravity、Claude Code、Codex、Cursor 等支持 Agent Skills 规范的工具。安装后，直接对 Agent 说**“用视频拆解技能拆解这条视频”**即可自动触发。
 
 ## 功能概览
 
